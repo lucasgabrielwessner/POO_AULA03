@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Composição</title>
+    <script>
+        class Motor {
+            constructor(tipo) {
+                this.tipo = tipo
+            }
+            ligar() {
+                console.log(`Motor ${this.tipo}: Ligado`);
+            }
+        }
+
+        class Carro {
+            constructor() {
+                this.motor = new Motor("V8");
+            }
+            ligar() {
+                console.log("Carro Ligado!");
+            }
+        }
+        const meuCarro = new Carro();
+        meuCarro.ligar();
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

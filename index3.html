@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixins</title>
+    <script>
+        //mixin para voar
+        const Voador = {
+            voar(){
+                console.log(`${this.nome} está voando!`);
+            }
+        }
+        //mixin para nadar
+        const Nadador = {
+            nadar(){
+                console.log(`${this.nome} está nadando!`);
+            }
+        }
+        class Pato{
+            constructor(nome){
+                this.nome = nome
+            }
+        }
+
+        //apelidar os mixins ao Pato
+        Object.assign(Pato.prototype, Voador, Nadador);
+
+        const pato = new Pato("Donald");
+
+        pato.voar();
+        pato.nadar();
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

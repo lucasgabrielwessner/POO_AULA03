@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getter/Setter</title>
+    <script>
+        class Pessoa{
+            constructor(nome){
+                this._nome = nome;
+            }
+            get nome(){
+                return this._nome.toUpperCase();
+            }
+            set nome(novoNome){
+                if(novoNome.length<2){
+                    throw new Error("Nome muito curto!");
+                }
+                this._nome = novoNome;
+            }
+        }
+
+        const pessoa = new Pessoa("João");
+        console.log(pessoa.nome);
+
+        const pessoa2 = new Pessoa("A");
+        console.log(pessoa2.nome);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

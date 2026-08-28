@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes Abstratas</title>
+    <script>
+        class Forma{
+            constructor(){
+                if(new.target  ===Forma){
+                    throw new Error("Forma Abstrata! Não pode ser inplementada")
+                }
+            }
+            calcularArea(){
+                throw new Error("Metodo Abstrato! Implemente na subclase")
+            }
+        }
+        class Circulo extends Forma{
+            constructor(raio){
+                super();
+                this.raio = raio;
+            }
+            calcularArea(){
+                return ((Math.PI)*(this.raio**2)).toFixed(2);
+            }
+        }
+
+        //const formas = new Formas();
+        const circulo = new Circulo(10);
+        console.log(circulo.calcularArea());
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

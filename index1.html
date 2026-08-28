@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polimorfismo com Herança</title>
+    <script>
+        class Animal{
+            fazerSom(){
+                console.log("Som genérico....");
+            }
+        }
+        class Cachorro extends Animal{
+            fazerSom(){
+                console.log("Au Au!");
+            }
+        } 
+        class Gato extends Animal{
+            fazerSom(){
+                console.log("Miau!");
+            }
+        }
+        class Pato extends Animal{
+            fazerSom(){
+                console.log("Quack!");
+            }
+        }
+        const pets = [new Cachorro(), new Gato(), new Pato()];
+        pets.forEach(pet => pet.fazerSom());         
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
